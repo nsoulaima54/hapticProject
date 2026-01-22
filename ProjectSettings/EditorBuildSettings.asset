@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/bHapticsMainScene.unity
+    guid: 43933867c180f9047b225afa2696b7dc
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 8a3fcf54ab871cb48a57794516c6ef73, type: 2}
+    Unity.XR.PICO.LivePreview.Settings: {fileID: 11400000, guid: bea4957dd7086bd47aefe9dd2685aef1, type: 2}
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 042bdba72ba5f454284ed6676bdfff2a, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 87995135a4866274195221eb6c5ceaff, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: f0222ba6f3ec640449ba688104b2cbf1, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 43d912473008a1f4bab33e716835656d, type: 2}
+  m_UseUCBPForAssetBundles: 0

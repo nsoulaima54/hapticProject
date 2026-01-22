@@ -1,0 +1,657 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c252863d3264814b8c34a1c4a2e762d, type: 3}
+  m_Name: Pan_3_HandGrabCollection
+  m_EditorClassIdentifier: 
+  _interactablesData:
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: 1.2712348, y: 0.42263958, z: 0.5973845}
+        rotation: {x: -0.06068475, y: -0.94373745, z: 0.25976714, w: 0.19544338}
+      handPose:
+        _handedness: 0
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.13389792, y: 0.44691518, z: -0.6611963, w: 0.58750165}
+        - {x: 0.19282639, y: -0.0528236, z: 0.08206073, w: 0.976368}
+        - {x: 0.13254543, y: 0.048874486, z: -0.07852821, w: 0.9868523}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.1722622, y: -0.015255729, z: -0.032880563, w: 0.9843843}
+        - {x: 0.5412213, y: 0.007933097, z: 0.024527866, w: 0.8404854}
+        - {x: 0.3360691, y: -0.018988341, z: 0.017141258, w: 0.9414904}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.28038007, y: -0.05589335, z: 0.021391138, w: 0.9580219}
+        - {x: 0.49708647, y: 0.0018080844, z: 0.012954022, w: 0.8676027}
+        - {x: 0.34715247, y: 0.014642018, z: 0.07489995, w: 0.93469834}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.29804397, y: -0.09412894, z: 0.07740104, w: 0.9467413}
+        - {x: 0.48638293, y: 0.01369613, z: 0.0415447, w: 0.87265027}
+        - {x: 0.36353087, y: 0.028983707, z: 0.02138782, w: 0.9308859}
+        - {x: 0.018311812, y: -0.14034289, z: 0.20703602, w: 0.9680419}
+        - {x: 0.2561131, y: -0.043924488, z: -0.071812265, w: 0.96297455}
+        - {x: 0.42954266, y: -0.021551123, z: 0.072684385, w: 0.8998589}
+        - {x: 0.35384083, y: 0.045729376, z: -0.0019009983, w: 0.9341855}
+      scale: 2.0347104
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: 1.2712348, y: 0.42263958, z: 0.5973845}
+        rotation: {x: -0.06068475, y: -0.94373745, z: 0.25976714, w: 0.19544338}
+      handPose:
+        _handedness: 0
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.13389792, y: 0.44691518, z: -0.6611963, w: 0.58750165}
+        - {x: 0.19282639, y: -0.0528236, z: 0.08206073, w: 0.976368}
+        - {x: 0.13254543, y: 0.048874486, z: -0.07852821, w: 0.9868523}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.1722622, y: -0.015255729, z: -0.032880563, w: 0.9843843}
+        - {x: 0.5412213, y: 0.007933097, z: 0.024527866, w: 0.8404854}
+        - {x: 0.3360691, y: -0.018988341, z: 0.017141258, w: 0.9414904}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.28038007, y: -0.05589335, z: 0.021391138, w: 0.9580219}
+        - {x: 0.49708647, y: 0.0018080844, z: 0.012954022, w: 0.8676027}
+        - {x: 0.34715247, y: 0.014642018, z: 0.07489995, w: 0.93469834}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.29804397, y: -0.09412894, z: 0.07740104, w: 0.9467413}
+        - {x: 0.48638293, y: 0.01369613, z: 0.0415447, w: 0.87265027}
+        - {x: 0.36353087, y: 0.028983707, z: 0.02138782, w: 0.9308859}
+        - {x: 0.018311812, y: -0.14034289, z: 0.20703602, w: 0.9680419}
+        - {x: 0.2561131, y: -0.043924488, z: -0.071812265, w: 0.96297455}
+        - {x: 0.42954266, y: -0.021551123, z: 0.072684385, w: 0.8998589}
+        - {x: 0.35384083, y: 0.045729376, z: -0.0019009983, w: 0.9341855}
+      scale: 2.0347104
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: 1.2712348, y: 0.42263958, z: 0.5973845}
+        rotation: {x: -0.06068475, y: -0.94373745, z: 0.25976714, w: 0.19544338}
+      handPose:
+        _handedness: 0
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.13389792, y: 0.44691518, z: -0.6611963, w: 0.58750165}
+        - {x: 0.19282639, y: -0.0528236, z: 0.08206073, w: 0.976368}
+        - {x: 0.13254543, y: 0.048874486, z: -0.07852821, w: 0.9868523}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.1722622, y: -0.015255729, z: -0.032880563, w: 0.9843843}
+        - {x: 0.5412213, y: 0.007933097, z: 0.024527866, w: 0.8404854}
+        - {x: 0.3360691, y: -0.018988341, z: 0.017141258, w: 0.9414904}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.28038007, y: -0.05589335, z: 0.021391138, w: 0.9580219}
+        - {x: 0.49708647, y: 0.0018080844, z: 0.012954022, w: 0.8676027}
+        - {x: 0.34715247, y: 0.014642018, z: 0.07489995, w: 0.93469834}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.29804397, y: -0.09412894, z: 0.07740104, w: 0.9467413}
+        - {x: 0.48638293, y: 0.01369613, z: 0.0415447, w: 0.87265027}
+        - {x: 0.36353087, y: 0.028983707, z: 0.02138782, w: 0.9308859}
+        - {x: 0.018311812, y: -0.14034289, z: 0.20703602, w: 0.9680419}
+        - {x: 0.2561131, y: -0.043924488, z: -0.071812265, w: 0.96297455}
+        - {x: 0.42954266, y: -0.021551123, z: 0.072684385, w: 0.8998589}
+        - {x: 0.35384083, y: 0.045729376, z: -0.0019009983, w: 0.9341855}
+      scale: 2.0347104
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: 1.2712348, y: 0.42263958, z: 0.5973845}
+        rotation: {x: -0.06068475, y: -0.94373745, z: 0.25976714, w: 0.19544338}
+      handPose:
+        _handedness: 0
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.13389792, y: 0.44691518, z: -0.6611963, w: 0.58750165}
+        - {x: 0.19282639, y: -0.0528236, z: 0.08206073, w: 0.976368}
+        - {x: 0.13254543, y: 0.048874486, z: -0.07852821, w: 0.9868523}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.1722622, y: -0.015255729, z: -0.032880563, w: 0.9843843}
+        - {x: 0.5412213, y: 0.007933097, z: 0.024527866, w: 0.8404854}
+        - {x: 0.3360691, y: -0.018988341, z: 0.017141258, w: 0.9414904}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.28038007, y: -0.05589335, z: 0.021391138, w: 0.9580219}
+        - {x: 0.49708647, y: 0.0018080844, z: 0.012954022, w: 0.8676027}
+        - {x: 0.34715247, y: 0.014642018, z: 0.07489995, w: 0.93469834}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.29804397, y: -0.09412894, z: 0.07740104, w: 0.9467413}
+        - {x: 0.48638293, y: 0.01369613, z: 0.0415447, w: 0.87265027}
+        - {x: 0.36353087, y: 0.028983707, z: 0.02138782, w: 0.9308859}
+        - {x: 0.018311812, y: -0.14034289, z: 0.20703602, w: 0.9680419}
+        - {x: 0.2561131, y: -0.043924488, z: -0.071812265, w: 0.96297455}
+        - {x: 0.42954266, y: -0.021551123, z: 0.072684385, w: 0.8998589}
+        - {x: 0.35384083, y: 0.045729376, z: -0.0019009983, w: 0.9341855}
+      scale: 2.0347106
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: 1.2712348, y: 0.42263958, z: 0.5973845}
+        rotation: {x: -0.06068475, y: -0.94373745, z: 0.25976714, w: 0.19544338}
+      handPose:
+        _handedness: 0
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.13389792, y: 0.44691518, z: -0.6611963, w: 0.58750165}
+        - {x: 0.19282639, y: -0.0528236, z: 0.08206073, w: 0.976368}
+        - {x: 0.13254543, y: 0.048874486, z: -0.07852821, w: 0.9868523}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.1722622, y: -0.015255729, z: -0.032880563, w: 0.9843843}
+        - {x: 0.5412213, y: 0.007933097, z: 0.024527866, w: 0.8404854}
+        - {x: 0.3360691, y: -0.018988341, z: 0.017141258, w: 0.9414904}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.28038007, y: -0.05589335, z: 0.021391138, w: 0.9580219}
+        - {x: 0.49708647, y: 0.0018080844, z: 0.012954022, w: 0.8676027}
+        - {x: 0.34715247, y: 0.014642018, z: 0.07489995, w: 0.93469834}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.29804397, y: -0.09412894, z: 0.07740104, w: 0.9467413}
+        - {x: 0.48638293, y: 0.01369613, z: 0.0415447, w: 0.87265027}
+        - {x: 0.36353087, y: 0.028983707, z: 0.02138782, w: 0.9308859}
+        - {x: 0.018311812, y: -0.14034289, z: 0.20703602, w: 0.9680419}
+        - {x: 0.2561131, y: -0.043924488, z: -0.071812265, w: 0.96297455}
+        - {x: 0.42954266, y: -0.021551123, z: 0.072684385, w: 0.8998589}
+        - {x: 0.35384083, y: 0.045729376, z: -0.0019009983, w: 0.9341855}
+      scale: 2.0347106
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: 1.2712348, y: 0.42263958, z: 0.5973845}
+        rotation: {x: -0.06068475, y: -0.94373745, z: 0.25976714, w: 0.19544338}
+      handPose:
+        _handedness: 0
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.13389792, y: 0.44691518, z: -0.6611963, w: 0.58750165}
+        - {x: 0.19282639, y: -0.0528236, z: 0.08206073, w: 0.976368}
+        - {x: 0.13254543, y: 0.048874486, z: -0.07852821, w: 0.9868523}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.1722622, y: -0.015255729, z: -0.032880563, w: 0.9843843}
+        - {x: 0.5412213, y: 0.007933097, z: 0.024527866, w: 0.8404854}
+        - {x: 0.3360691, y: -0.018988341, z: 0.017141258, w: 0.9414904}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.28038007, y: -0.05589335, z: 0.021391138, w: 0.9580219}
+        - {x: 0.49708647, y: 0.0018080844, z: 0.012954022, w: 0.8676027}
+        - {x: 0.34715247, y: 0.014642018, z: 0.07489995, w: 0.93469834}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.29804397, y: -0.09412894, z: 0.07740104, w: 0.9467413}
+        - {x: 0.48638293, y: 0.01369613, z: 0.0415447, w: 0.87265027}
+        - {x: 0.36353087, y: 0.028983707, z: 0.02138782, w: 0.9308859}
+        - {x: 0.018311812, y: -0.14034289, z: 0.20703602, w: 0.9680419}
+        - {x: 0.2561131, y: -0.043924488, z: -0.071812265, w: 0.96297455}
+        - {x: 0.42954266, y: -0.021551123, z: 0.072684385, w: 0.8998589}
+        - {x: 0.35384083, y: 0.045729376, z: -0.0019009983, w: 0.9341855}
+      scale: 2.0347106
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: 1.2712348, y: 0.42263958, z: 0.5973845}
+        rotation: {x: -0.06068475, y: -0.94373745, z: 0.25976714, w: 0.19544338}
+      handPose:
+        _handedness: 0
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.13389792, y: 0.44691518, z: -0.6611963, w: 0.58750165}
+        - {x: 0.19282639, y: -0.0528236, z: 0.08206073, w: 0.976368}
+        - {x: 0.13254543, y: 0.048874486, z: -0.07852821, w: 0.9868523}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.1722622, y: -0.015255729, z: -0.032880563, w: 0.9843843}
+        - {x: 0.5412213, y: 0.007933097, z: 0.024527866, w: 0.8404854}
+        - {x: 0.3360691, y: -0.018988341, z: 0.017141258, w: 0.9414904}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.28038007, y: -0.05589335, z: 0.021391138, w: 0.9580219}
+        - {x: 0.49708647, y: 0.0018080844, z: 0.012954022, w: 0.8676027}
+        - {x: 0.34715247, y: 0.014642018, z: 0.07489995, w: 0.93469834}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.29804397, y: -0.09412894, z: 0.07740104, w: 0.9467413}
+        - {x: 0.48638293, y: 0.01369613, z: 0.0415447, w: 0.87265027}
+        - {x: 0.36353087, y: 0.028983707, z: 0.02138782, w: 0.9308859}
+        - {x: 0.018311812, y: -0.14034289, z: 0.20703602, w: 0.9680419}
+        - {x: 0.2561131, y: -0.043924488, z: -0.071812265, w: 0.96297455}
+        - {x: 0.42954266, y: -0.021551123, z: 0.072684385, w: 0.8998589}
+        - {x: 0.35384083, y: 0.045729376, z: -0.0019009983, w: 0.9341855}
+      scale: 2.0347106
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: 1.2712348, y: 0.42263958, z: 0.5973845}
+        rotation: {x: -0.06068475, y: -0.94373745, z: 0.25976714, w: 0.19544338}
+      handPose:
+        _handedness: 0
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.13389792, y: 0.44691518, z: -0.6611963, w: 0.58750165}
+        - {x: 0.19282639, y: -0.0528236, z: 0.08206073, w: 0.976368}
+        - {x: 0.13254543, y: 0.048874486, z: -0.07852821, w: 0.9868523}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.1722622, y: -0.015255729, z: -0.032880563, w: 0.9843843}
+        - {x: 0.5412213, y: 0.007933097, z: 0.024527866, w: 0.8404854}
+        - {x: 0.3360691, y: -0.018988341, z: 0.017141258, w: 0.9414904}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.28038007, y: -0.05589335, z: 0.021391138, w: 0.9580219}
+        - {x: 0.49708647, y: 0.0018080844, z: 0.012954022, w: 0.8676027}
+        - {x: 0.34715247, y: 0.014642018, z: 0.07489995, w: 0.93469834}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.29804397, y: -0.09412894, z: 0.07740104, w: 0.9467413}
+        - {x: 0.48638293, y: 0.01369613, z: 0.0415447, w: 0.87265027}
+        - {x: 0.36353087, y: 0.028983707, z: 0.02138782, w: 0.9308859}
+        - {x: 0.018311812, y: -0.14034289, z: 0.20703602, w: 0.9680419}
+        - {x: 0.2561131, y: -0.043924488, z: -0.071812265, w: 0.96297455}
+        - {x: 0.42954266, y: -0.021551123, z: 0.072684385, w: 0.8998589}
+        - {x: 0.35384083, y: 0.045729376, z: -0.0019009983, w: 0.9341855}
+      scale: 2.0347106
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: 1.2712348, y: 0.42263958, z: 0.5973845}
+        rotation: {x: -0.06068475, y: -0.94373745, z: 0.25976714, w: 0.19544338}
+      handPose:
+        _handedness: 0
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.13389792, y: 0.44691518, z: -0.6611963, w: 0.58750165}
+        - {x: 0.19282639, y: -0.0528236, z: 0.08206073, w: 0.976368}
+        - {x: 0.13254543, y: 0.048874486, z: -0.07852821, w: 0.9868523}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.1722622, y: -0.015255729, z: -0.032880563, w: 0.9843843}
+        - {x: 0.5412213, y: 0.007933097, z: 0.024527866, w: 0.8404854}
+        - {x: 0.3360691, y: -0.018988341, z: 0.017141258, w: 0.9414904}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.28038007, y: -0.05589335, z: 0.021391138, w: 0.9580219}
+        - {x: 0.49708647, y: 0.0018080844, z: 0.012954022, w: 0.8676027}
+        - {x: 0.34715247, y: 0.014642018, z: 0.07489995, w: 0.93469834}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.29804397, y: -0.09412894, z: 0.07740104, w: 0.9467413}
+        - {x: 0.48638293, y: 0.01369613, z: 0.0415447, w: 0.87265027}
+        - {x: 0.36353087, y: 0.028983707, z: 0.02138782, w: 0.9308859}
+        - {x: 0.018311812, y: -0.14034289, z: 0.20703602, w: 0.9680419}
+        - {x: 0.2561131, y: -0.043924488, z: -0.071812265, w: 0.96297455}
+        - {x: 0.42954266, y: -0.021551123, z: 0.072684385, w: 0.8998589}
+        - {x: 0.35384083, y: 0.045729376, z: -0.0019009983, w: 0.9341855}
+      scale: 2.0347106
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0

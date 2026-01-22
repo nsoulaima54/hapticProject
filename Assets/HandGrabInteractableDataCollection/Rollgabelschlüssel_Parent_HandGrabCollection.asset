@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c252863d3264814b8c34a1c4a2e762d, type: 3}
+  m_Name: "Rollgabelschl\xFCssel_Parent_HandGrabCollection"
+  m_EditorClassIdentifier: 
+  _interactablesData:
+  - poses:
+    - gripPose:
+        position: {x: 0.043958127, y: -0.07379774, z: 0.039069213}
+        rotation: {x: -0.038758103, y: -0.73473364, z: -0.6719786, w: -0.08431594}
+      handPose:
+        _handedness: 1
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.12804963, y: -0.36044788, z: 0.7026212, w: 0.60000384}
+        - {x: 0.19348463, y: 0.0527596, z: -0.08205148, w: 0.976242}
+        - {x: 0.24909355, y: -0.03790065, z: 0.073966525, w: 0.964907}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.38343844, y: 0.07647139, z: 0.015734723, w: 0.9202608}
+        - {x: 0.63793993, y: -0.010942933, z: -0.02319878, w: 0.7696592}
+        - {x: 0.42439255, y: 0.016588673, z: -0.016975645, w: 0.90516764}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.30432877, y: 0.07217221, z: -0.027256351, w: 0.94943815}
+        - {x: 0.5431399, y: -0.0024480033, z: -0.012935139, w: 0.8395395}
+        - {x: 0.35130367, y: -0.014824041, z: -0.07523843, w: 0.93311644}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.37494424, y: 0.09250236, z: -0.08602364, w: 0.9184011}
+        - {x: 0.68774974, y: -0.02088538, z: -0.041672494, w: 0.7244503}
+        - {x: 0.47732523, y: -0.027959626, z: -0.026479585, w: 0.877883}
+        - {x: 0.0183118, y: 0.14034289, z: -0.20703606, w: 0.9680419}
+        - {x: 0.42244005, y: 0.017994663, z: 0.07297212, w: 0.90326965}
+        - {x: 0.64763653, y: 0.0070082345, z: -0.0862892, w: 0.7570155}
+        - {x: 0.49345464, y: -0.042405546, z: 0.0023348718, w: 0.8687346}
+      scale: 0.9625679
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: 0.046501193, y: -0.08188639, z: -0.0408039}
+        rotation: {x: 0.68983424, y: -0.06916767, z: 0.059024137, w: -0.7182346}
+      handPose:
+        _handedness: 0
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.13295645, y: 0.43522727, z: -0.66653603, w: 0.590449}
+        - {x: 0.19928652, y: -0.052194186, z: 0.08196733, w: 0.9751115}
+        - {x: 0.33680642, y: 0.029044548, z: -0.06971825, w: 0.9385401}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.33411428, y: -0.0697451, z: -0.020162342, w: 0.93973255}
+        - {x: 0.6380737, y: 0.010947227, z: 0.023196544, w: 0.7695484}
+        - {x: 0.39333406, y: -0.017461896, z: 0.017052494, w: 0.91907215}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.3380166, y: -0.07349685, z: 0.030379025, w: 0.93777436}
+        - {x: 0.6055918, y: 0.0033413, z: 0.012844058, w: 0.7956652}
+        - {x: 0.41552702, y: 0.017643603, z: 0.08035362, w: 0.90585315}
+        - {x: 0, y: 0, z: 0, w: 1.0000002}
+        - {x: 0.35722044, y: -0.09144486, z: 0.0834921, w: 0.9257759}
+        - {x: 0.6012151, y: 0.017767042, z: 0.041941047, w: 0.7977884}
+        - {x: 0.4537398, y: 0.028214527, z: 0.025430981, w: 0.89032495}
+        - {x: 0.01831183, y: -0.14034286, z: 0.20703603, w: 0.9680419}
+        - {x: 0.32212576, y: -0.0040899026, z: -0.080370374, w: 0.9432705}
+        - {x: 0.4876525, y: -0.01800291, z: 0.07660793, w: 0.8694841}
+        - {x: 0.46700537, y: 0.0431369, z: -0.0022541974, w: 0.88319904}
+      scale: 0.9600689
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0

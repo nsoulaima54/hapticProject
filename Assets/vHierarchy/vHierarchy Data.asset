@@ -1,0 +1,238 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a9752b0c8e144801967e6897679604b, type: 3}
+  m_Name: vHierarchy Data
+  m_EditorClassIdentifier: 
+  sceneDatas_byGuid:
+    keys:
+    - 43933867c180f9047b225afa2696b7dc
+    values:
+    - goDatas_byGlobalId:
+        keys:
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1757169429-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1064325383-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-121752297-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-270078948-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1319752893-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-9040074458005239455-1718683137
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-208662436-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1902455571-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-6029929497368292016-1718683137
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-5352841586010704810-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-6029929497368292022-1718683137
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-2787161558690381019-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-2413857518748068270-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-8612535871149095445-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1925528138577213918-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-8349761402998734868-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-4757191375824416777-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-3869564651161846785-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-4611448953089576435-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1205384498-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-998222074-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1012118061-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1436499063-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-8349294973750491670-9160267057865506488
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1285473911-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-2211959235472564238-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-105101989-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1126891690-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1890865252-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-616378889-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-684311197117720566-385638222
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-2984183990360535120-385638222
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-693184836-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1822274968-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-322865575-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1454989266423716-1170646733
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1441949093026986903-916201457
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-7324006882375084261-389868167
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-5691639759552648958-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-296617650538023323-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-4829385607816671454-0
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-1690855648741090237-1130724479
+        - globalObjectIdString: GlobalObjectId_V1-2-43933867c180f9047b225afa2696b7dc-121387170359387288-1130724479
+        values:
+        - colorIndex: 2
+          iconNameOrGuid: AvatarMask On Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 3
+          iconNameOrGuid: Settings Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: DirectionalLight Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: EventSystem Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 3
+          iconNameOrGuid: Settings Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 2
+          iconNameOrGuid: AvatarMask On Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: Settings Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: Settings Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 2
+          iconNameOrGuid: Settings Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 7
+          iconNameOrGuid: Canvas Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 2
+          iconNameOrGuid: Camera Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 7
+          iconNameOrGuid: MeshCollider Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: MeshCollider Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 7
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 7
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 7
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 7
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 2
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 2
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 5
+          iconNameOrGuid: Tree Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: Settings Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 5
+          iconNameOrGuid: Tree Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 5
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 5
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 6
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: Settings Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: BoxCollider Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 2
+          iconNameOrGuid: Settings Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 8
+          iconNameOrGuid: Canvas Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: Canvas Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: AvatarMask On Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: AvatarMask On Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 2
+          iconNameOrGuid: cs Script Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 2
+          iconNameOrGuid: SphereCollider Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 9
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: Settings Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: Settings Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 0
+          iconNameOrGuid: Settings Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 3
+          iconNameOrGuid: cs Script Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 3
+          iconNameOrGuid: cs Script Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 3
+          iconNameOrGuid: cs Script Icon
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 2
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+        - colorIndex: 2
+          iconNameOrGuid: 
+          isIconRecursive: 0
+          isColorRecursive: 0
+  bookmarks: []
+  bookmarkedScenePaths: []

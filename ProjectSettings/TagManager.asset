@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - QDSUIBackplateGradient
+  - QDSUIToggleButton
+  - QDSUIBorderlessButton
+  - QDSUIPrimaryButton
+  - QDSUITextSecondaryColor
+  - QDSUIToggleSwitch
+  - QDSUIIcon
+  - QDSUISection
+  - QDSUISecondaryButton
+  - QDSUITooltip
+  - QDSUIAccentColor
+  - QDSUIToggleBorderlessButton
+  - QDSUIDestructiveButton
+  - QDSUITextInvertedColor
+  - QDSUISharedThemeColor
+  - QDSUITextSecondaryInvertedColor
+  - CompressorTank
+  - CopperTube
+  - SteelTube
+  - SETTINGS
+  - BAKE
+  - MicroRight
+  - MicroLeft
+  - Knife
+  - Hand
+  - Finger
+  - Suite
+  - Hands
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Overlay UI
+  - Water
+  - UI
+  - FlameCollision
+  - OITTransparency
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: New Layer 1
+    uniqueID: 2665870801
+    locked: 0
+  - name: New Layer 2
+    uniqueID: 1612603869
+    locked: 0
+  m_RenderingLayers:
+  - Default
